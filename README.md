@@ -1,26 +1,27 @@
 # Manivel R — Cybersecurity Portfolio
 
-A cinematic, recruiter-friendly portfolio for Manivel R, a Computer Science (AI & ML) undergraduate focused on ethical hacking, web security, CTFs, and AI-assisted defensive security.
+Personal portfolio for Manivel R, a B.E. Computer Science (AI & ML) undergraduate at Anna University, Tiruchirappalli.
 
-**Live site:** [manivelx.github.io](https://manivelx.github.io/)
+**Live site:** https://manivelx.github.io/
 
-## What improved
+## Focus
 
-- Sharper hero section with internship-ready positioning and trust signals
-- New focus-area section for application security, recon automation, and AI for defense
-- Stronger project storytelling with recruiter-friendly bullet points
-- Certifications section added to surface learning progress clearly
-- Better accessibility with skip link and more complete navigation
-- Dynamic footer year and reusable copy-email handling in JavaScript
-- Resume page refreshed to align with the portfolio narrative
+Application security, ethical hacking, network reconnaissance, CTF practice, and AI-assisted defensive tooling.
+
+## Featured projects
+
+- **[AdaptShield](https://github.com/manivelx/AdaptShield):** early-stage conversation-security API with a phrase-based baseline, optional OpenAI-backed analysis, evidence checks, and draft rules. Detection accuracy has not been measured.
+- **[CyberRecon Agent](https://github.com/manivelx/cyberrecon-agent):** rule-based Nmap reconnaissance for private IPv4 targets, with XML validation, audit logging, Markdown reports, demo mode, and local MCP tools.
+- **[SecureLearn Agent](https://github.com/manivelx/SecureLearnAgent):** CLI cybersecurity study assistant with curriculum, CTF-hint, quiz, and personalization prompt wrappers, canned demo responses, configurable Gemini integration, and local MCP tools.
+- **[Quantum-VRP / FluxRoute](https://github.com/manivelx/Quantum-VRP):** team hackathon prototype applying published routing optimizers to a capacitated vehicle-routing problem.
+
+Project descriptions reflect repository implementations and distinguish untested or early-stage functionality from verified behavior.
 
 ## Technology
 
-- HTML5
-- CSS3 — custom properties, Grid, Flexbox, keyframe animation, responsive media queries
-- Vanilla JavaScript — `IntersectionObserver`, Canvas API, clipboard actions, motion-aware interactions
-
-No frameworks, build step, or third-party icon library is required.
+- HTML5, CSS3, vanilla JavaScript
+- Responsive layout, CSS motion, Intersection Observer, and Canvas API
+- No frontend framework or build step
 
 ## Run locally
 
@@ -28,23 +29,10 @@ No frameworks, build step, or third-party icon library is required.
 python3 -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
-
-## Project structure
-
-```text
-.
-├── index.html
-├── styles.css
-├── script.js
-├── profile_pic.jpeg
-├── Manivel_R_Portfolio_Resume.html
-└── README.md
-```
+Open http://localhost:8000.
 
 ## Contact
 
-- Email: [mr.manivel.r@gmail.com](mailto:mr.manivel.r@gmail.com)
-- GitHub: [manivelx](https://github.com/manivelx)
-- LinkedIn: [mr-manivel-r](https://linkedin.com/in/manivelr)
-- Location: Tiruchirappalli, Tamil Nadu
+- GitHub: https://github.com/manivelx
+- LinkedIn: https://linkedin.com/in/mr-manivel-r
+- Email: mr.manivel.r@gmail.com
