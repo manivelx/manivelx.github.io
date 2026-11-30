@@ -212,16 +212,16 @@
           <div>
             <div class="kicker-row"><p class="card-kicker">ACTIVE DEVELOPMENT</p><span class="status-pill"><i></i>Work in progress</span></div>
             <h3>AdaptShield</h3>
-            <p>Early-stage conversation-security API that scores multi-turn prompt-attack signals and drafts a response rule. The current baseline is phrase-based; optional model-assisted analysis has not been evaluated.</p>
+            <p>Offline detector for prompt-injection and multi-turn jailbreak attempts. A locally trained TF-IDF + logistic-regression baseline scores user-turn evidence; this is an early prototype, not a production-validated detector.</p>
             <ul class="project-points">
-              <li>Heuristic baseline with optional OpenAI-backed context analysis</li>
-              <li>Checks model-reported evidence against the cited user turn</li>
-              <li>Draft rules are suggestions, not enforced firewall controls</li>
+              <li>Local TF-IDF features and logistic-regression classification</li>
+              <li>Conversation-aware evidence from user turns; assistant quotes are not treated as attack evidence</li>
+              <li>Trained on 40 synthetic examples; no hosted LLM inference API is used</li>
             </ul>
             <a class="repo-link" href="https://github.com/manivelx/AdaptShield" target="_blank" rel="noreferrer"><svg><use href="#github" /></svg>View repo — code in progress</a>
           </div>
           <div class="project-art shield-art"><svg><use href="#shield" /></svg><i></i><i></i></div>
-          <span class="project-stack"><span class="tech-chip">PYTHON</span><span class="tech-chip">FASTAPI</span><span class="tech-chip">OPENAI</span></span>
+          <span class="project-stack"><span class="tech-chip">PYTHON</span><span class="tech-chip">SCIKIT-LEARN</span><span class="tech-chip">TF-IDF</span></span>
         </article>
 
         <article class="project-card project-light reveal">
