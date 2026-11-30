@@ -10,7 +10,7 @@ Application security, ethical hacking, network reconnaissance, CTF practice, and
 
 ## Featured projects
 
-- **[AdaptShield](https://github.com/manivelx/AdaptShield):** early-stage conversation-security API with a phrase-based baseline, optional OpenAI-backed analysis, evidence checks, and draft rules. Detection accuracy has not been measured.
+- **[AdaptShield](https://github.com/manivelx/AdaptShield):** offline, locally trained detector for prompt-injection and multi-turn jailbreak attempts using TF-IDF and logistic regression. The current prototype uses 40 synthetic examples; it has no production-validated accuracy claim and uses no hosted inference API.
 - **[CyberRecon Agent](https://github.com/manivelx/cyberrecon-agent):** rule-based Nmap reconnaissance for private IPv4 targets, with XML validation, audit logging, Markdown reports, demo mode, and local MCP tools.
 - **[SecureLearn Agent](https://github.com/manivelx/SecureLearnAgent):** CLI cybersecurity study assistant with curriculum, CTF-hint, quiz, and personalization prompt wrappers, canned demo responses, configurable Gemini integration, and local MCP tools.
 - **[Quantum-VRP / FluxRoute](https://github.com/manivelx/Quantum-VRP):** team hackathon prototype applying published routing optimizers to a capacitated vehicle-routing problem.
