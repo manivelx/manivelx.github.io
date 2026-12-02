@@ -24,10 +24,10 @@
   <path d="M820 0H1200V340H930Z" fill="#e53935" opacity=".035"/>
   <path d="M64 54H420" stroke="#e53935" stroke-width="2" opacity=".85"/>
   <text x="64" y="91" fill="#ff625b" font-family="monospace" font-size="14" font-weight="700" letter-spacing="4">MANIVEL X  /  SELECTED WORK</text>
-  <text x="60" y="165" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="800" letter-spacing="1">ENGINEERING WITH</text>
-  <text x="60" y="222" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="800" letter-spacing="1">A SECURITY MINDSET.</text>
-  <rect x="64" y="252" width="112" height="4" rx="2" fill="url(#red)"/>
-  <text x="64" y="291" fill="#b8b8bf" font-family="monospace" font-size="13" letter-spacing="2.5">SOFTWARE  ·  AI / ML  ·  APPLICATION SECURITY  ·  LINUX</text>
+  <text x="60" y="169" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="800" letter-spacing="1">CYBERSECURITY</text>
+  <text x="64" y="218" fill="#d9d9de" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" letter-spacing="1.2">OFFENSE &amp; DEFENSE.</text>
+  <rect x="64" y="246" width="112" height="4" rx="2" fill="url(#red)"/>
+  <text x="64" y="285" fill="#b8b8bf" font-family="monospace" font-size="12" letter-spacing="1.7">OFFENSIVE SECURITY  ·  DEFENSIVE SECURITY  ·  AI / ML</text>
 
   <g transform="translate(1000 170)">
     <circle r="132" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="1.5"/>
@@ -51,7 +51,7 @@
       </circle>
     </g>
     <circle r="4" fill="#fff" opacity=".8"/>
-    <g transform="translate(-72 -66) scale(.145)">
+    <g transform="translate(-122.1 -107.9) scale(.19)">
       <path d="M466 411L630 567L599 597L466 473Z" fill="#f5f5f7"/>
       <path d="M466 494L512 537L512 629L466 673Z" fill="#f5f5f7"/>
       <path d="M781 472L781 701L735 655L735 579L660 653L599 653L735 508Z" fill="#f5f5f7"/>
