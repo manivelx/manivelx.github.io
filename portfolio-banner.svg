@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Manivel R portfolio banner</title>
+<desc id="desc">A black, white and red portfolio banner with a subtle technical grid, animated radar sweep and Manivel X monogram.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#08090c"/>
+    <stop offset=".55" stop-color="#15161b"/>
+    <stop offset="1" stop-color="#090a0d"/>
+  </linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ff7770"/>
+    <stop offset=".52" stop-color="#e53935"/>
+    <stop offset="1" stop-color="#8f1717"/>
+  </linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".045"/>
+  </pattern>
+  <clipPath id="clip"><rect width="1200" height="340" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <rect width="1200" height="340" fill="url(#grid)"/>
+  <rect width="12" height="340" fill="url(#red)"/>
+  <path d="M820 0H1200V340H930Z" fill="#e53935" opacity=".035"/>
+  <path d="M64 54H420" stroke="#e53935" stroke-width="2" opacity=".85"/>
+  <text x="64" y="91" fill="#ff625b" font-family="monospace" font-size="14" font-weight="700" letter-spacing="4">MANIVEL X  /  SELECTED WORK</text>
+  <text x="60" y="165" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="800" letter-spacing="1">ENGINEERING WITH</text>
+  <text x="60" y="222" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="800" letter-spacing="1">A SECURITY MINDSET.</text>
+  <rect x="64" y="252" width="112" height="4" rx="2" fill="url(#red)"/>
+  <text x="64" y="291" fill="#b8b8bf" font-family="monospace" font-size="13" letter-spacing="2.5">SOFTWARE  ·  AI / ML  ·  APPLICATION SECURITY  ·  LINUX</text>
+
+  <g transform="translate(1000 170)">
+    <circle r="132" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="1.5"/>
+    <circle r="116" fill="none" stroke="#e53935" stroke-opacity=".34" stroke-width="1.5"/>
+    <circle r="99" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1" stroke-dasharray="2 8"/>
+    <circle r="132" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="112 718" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="116" fill="none" stroke="url(#red)" stroke-width="4" stroke-dasharray="66 663" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <g>
+      <path d="M0 0L0 -106A106 106 0 0 1 75 -75Z" fill="#e53935" opacity=".17">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0 0V-106" stroke="#ff625b" stroke-width="1.5" opacity=".85">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="0" cy="-106" r="3.5" fill="#ff625b">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <circle r="4" fill="#fff" opacity=".8"/>
+    <g transform="translate(-72 -66) scale(.145)">
+      <path d="M466 411L630 567L599 597L466 473Z" fill="#f5f5f7"/>
+      <path d="M466 494L512 537L512 629L466 673Z" fill="#f5f5f7"/>
+      <path d="M781 472L781 701L735 655L735 579L660 653L599 653L735 508Z" fill="#f5f5f7"/>
+      <path d="M478 748L785 414L819 388L798 432L503 742Z" fill="#ed2929"/>
+    </g>
+  </g>
+  <path d="M870 170H1200" stroke="#fff" stroke-opacity=".07"/>
+  <path d="M1000 8V332" stroke="#fff" stroke-opacity=".07"/>
+</g>
+</svg>
