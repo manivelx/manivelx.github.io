@@ -19,12 +19,10 @@
 **Live site:** https://manivelx.github.io/
 
 <h2 align="center">• focus •</h2>
-<hr />
 
 Application security, ethical hacking, network reconnaissance, CTF practice, and AI-assisted defensive tooling.
 
 <h2 align="center">• featured projects •</h2>
-<hr />
 
 - **[AdaptShield](https://github.com/manivelx/AdaptShield):** offline, locally trained detector for prompt-injection and multi-turn jailbreak attempts using TF-IDF and logistic regression. The current prototype uses 40 synthetic examples; it has no production-validated accuracy claim and uses no hosted inference API.
 - **[CyberRecon Agent](https://github.com/manivelx/cyberrecon-agent):** rule-based Nmap reconnaissance for private IPv4 targets, with XML validation, audit logging, Markdown reports, demo mode, and local MCP tools.
@@ -34,14 +32,12 @@ Application security, ethical hacking, network reconnaissance, CTF practice, and
 Project descriptions reflect repository implementations and distinguish untested or early-stage functionality from verified behavior.
 
 <h2 align="center">• technology •</h2>
-<hr />
 
 - HTML5, CSS3, vanilla JavaScript
 - Responsive layout, CSS motion, Intersection Observer, and Canvas API
 - No frontend framework or build step
 
 <h2 align="center">• run locally •</h2>
-<hr />
 
 ```bash
 python3 -m http.server 8000
@@ -50,7 +46,6 @@ python3 -m http.server 8000
 Open http://localhost:8000.
 
 <h2 align="center">• contact •</h2>
-<hr />
 
 - GitHub: https://github.com/manivelx
 - LinkedIn: https://linkedin.com/in/mr-manivel-r
