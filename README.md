@@ -1,14 +1,11 @@
-<h1 align="center">Manivel R — Portfolio</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=900&lines=HTML5%20%20%C2%B7%20%20CSS3%20%20%C2%B7%20%20JAVASCRIPT%20%20%C2%B7%20%20PORTFOLIO" alt="HTML5, CSS3, JAVASCRIPT, PORTFOLIO" />
+  <img src="./readme-banner.svg" alt="Manivel R · Portfolio — CYBERSECURITY · AI / ML · LINUX SYSTEMS" width="100%" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-171717?style=for-the-badge&labelColor=E53935" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-171717?style=for-the-badge&labelColor=E53935" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JAVASCRIPT-171717?style=for-the-badge&labelColor=E53935" alt="JAVASCRIPT" />
-  <img src="https://img.shields.io/badge/PORTFOLIO-171717?style=for-the-badge&labelColor=E53935" alt="PORTFOLIO" />
+  <img src="https://img.shields.io/badge/JavaScript-171717?style=for-the-badge&labelColor=E53935" alt="JavaScript" />
 </p>
 
 <p align="center">
