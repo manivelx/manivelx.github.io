@@ -1,24 +1,29 @@
-# Manivel R — Portfolio Website
+<p align="center"><img src="./logo.svg" width="76" alt="MR portfolio monogram" /></p>
 
-A lightweight personal portfolio presenting my work across cybersecurity, AI/ML and Linux engineering.
+<h1 align="center">Manivel R — Digital Portfolio</h1>
+<p align="center"><strong>Cybersecurity · Artificial Intelligence · Linux Systems</strong></p>
 
-**Live website:** [manivelx.github.io](https://manivelx.github.io/)
+The public-facing portfolio for selected projects, technical interests, learning progress and contact information. Built with browser-native technologies and no frontend framework or build step.
 
-## What the site presents
+**Live site:** [manivelx.github.io](https://manivelx.github.io/)
 
-- Selected software and security projects.
-- Technical interests, tools and learning progress.
+## What you'll find
+
+- Selected software, AI/ML and security projects.
+- Technical interests, tools and current learning.
 - Academic background and contact links.
-- A responsive interface with custom CSS motion and visual effects.
+- Responsive layouts with custom CSS motion and visual effects.
 
-## Built with
+## Built for the browser
 
-- HTML for page structure.
-- CSS for layout, responsive styling and animation.
-- Vanilla JavaScript for interactive behaviour.
-- Canvas API and Intersection Observer for selected visual effects.
+| Layer | Implementation |
+|---|---|
+| Structure | HTML |
+| Visual system | CSS, responsive layout and animation |
+| Interaction | Vanilla JavaScript |
+| Motion and visibility | Canvas API and Intersection Observer |
 
-There is no frontend framework or build step.
+There is no frontend framework and no build step.
 
 ## Run locally
 
@@ -30,20 +35,21 @@ python3 -m http.server 8000
 
 Open [http://localhost:8000](http://localhost:8000).
 
-## Source layout
+## Source map
 
 - `index.html` — portfolio page.
-- `styles.css` — visual system and responsive layout.
+- `styles.css` — visual system and responsive styling.
 - `script.js` — client-side interactions.
-- `assets/` — visual assets used by the site.
+- `assets/` — images and visual assets.
 - `scripts/validate_site.py` — site validation helper.
 - `.github/workflows/site-check.yml` — automated site check.
 
 ## Project links
 
-The portfolio links to the source repositories for AdaptShield, CyberRecon Agent, SecureLearn Agent, ZERO, Linux projects, machine-learning exercises and other work. Repository descriptions should be read alongside their own implementation status; planned work is not presented as a completed feature.
+The site links to source repositories for security research, local AI, Linux engineering and machine-learning practice. Each repository is the source of truth for its own implementation status; planned work is not presented as completed functionality.
 
 ## Contact
 
-- GitHub: [@manivelx](https://github.com/manivelx)
-- LinkedIn: [Manivel R](https://www.linkedin.com/in/mr-manivel-r/)
+- [GitHub](https://github.com/manivelx)
+- [LinkedIn](https://www.linkedin.com/in/mr-manivel-r/)
+- [Portfolio](https://manivelx.github.io/)
