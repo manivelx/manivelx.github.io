@@ -1,52 +1,49 @@
-<p align="center">
-  <img src="./readme-banner.svg" alt="Manivel R · Portfolio — CYBERSECURITY · AI / ML · LINUX ENGINEERING" width="100%" />
-</p>
+# Manivel R — Portfolio Website
 
-<p align="center"><strong>Personal portfolio for Manivel R, a B.E. Computer Science (AI & ML) undergraduate at Anna University, Tiruchirappalli.</strong></p>
+A lightweight personal portfolio presenting my work across cybersecurity, AI/ML and Linux engineering.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PROFILE-DEVELOPER_PORTFOLIO-E53935?style=for-the-badge&labelColor=171717" alt="PROFILE: DEVELOPER PORTFOLIO" />
-  <img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY___AI_ML-F59E0B?style=for-the-badge&labelColor=171717" alt="FOCUS: CYBERSECURITY · AI/ML" />
-  <img src="https://img.shields.io/badge/SITE-MANIVELX.GITHUB.IO-F8FAFC?style=for-the-badge&labelColor=171717" alt="SITE: MANIVELX.GITHUB.IO" />
-</p>
+**Live website:** [manivelx.github.io](https://manivelx.github.io/)
 
-<p align="center">
-  <a href="https://github.com/manivelx/manivelx.github.io"><img src="https://img.shields.io/badge/GITHUB-SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repository" /></a> &nbsp; <a href="https://manivelx.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-MANIVELX.GITHUB.IO-EC4899?style=for-the-badge" alt="Portfolio website" /></a> &nbsp; <a href="https://www.linkedin.com/in/mr-manivel-r/"><img src="https://img.shields.io/badge/LINKEDIN-PROFILE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
-</p>
+## What the site presents
 
----
+- Selected software and security projects.
+- Technical interests, tools and learning progress.
+- Academic background and contact links.
+- A responsive interface with custom CSS motion and visual effects.
 
-**Live site:** https://manivelx.github.io/
+## Built with
 
-<h2 align="center">• focus •</h2>
+- HTML for page structure.
+- CSS for layout, responsive styling and animation.
+- Vanilla JavaScript for interactive behaviour.
+- Canvas API and Intersection Observer for selected visual effects.
 
-Application security, ethical hacking, network reconnaissance, CTF practice, and AI-assisted defensive tooling.
+There is no frontend framework or build step.
 
-<h2 align="center">• featured projects •</h2>
+## Run locally
 
-- **[AdaptShield](https://github.com/manivelx/AdaptShield):** offline, locally trained detector for prompt-injection and multi-turn jailbreak attempts using TF-IDF and logistic regression. The current prototype uses 40 synthetic examples; it has no production-validated accuracy claim and uses no hosted inference API.
-- **[CyberRecon Agent](https://github.com/manivelx/cyberrecon-agent):** rule-based Nmap reconnaissance for private IPv4 targets, with XML validation, audit logging, Markdown reports, demo mode, and local MCP tools.
-- **[SecureLearn Agent](https://github.com/manivelx/SecureLearnAgent):** CLI cybersecurity study assistant with curriculum, CTF-hint, quiz, and personalization prompt wrappers, canned demo responses, configurable Gemini integration, and local MCP tools.
-- **[Quantum-VRP / FluxRoute](https://github.com/manivelx/Quantum-VRP):** team hackathon prototype applying published routing optimizers to a capacitated vehicle-routing problem.
-
-Project descriptions reflect repository implementations and distinguish untested or early-stage functionality from verified behavior.
-
-<h2 align="center">• technology •</h2>
-
-- HTML5, CSS3, vanilla JavaScript
-- Responsive layout, CSS motion, Intersection Observer, and Canvas API
-- No frontend framework or build step
-
-<h2 align="center">• run locally •</h2>
+From the repository root:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Open http://localhost:8000.
+Open [http://localhost:8000](http://localhost:8000).
 
-<h2 align="center">• contact •</h2>
+## Source layout
 
-- GitHub: https://github.com/manivelx
-- LinkedIn: https://linkedin.com/in/mr-manivel-r
-- Email: mr.manivel.r@gmail.com
+- `index.html` — portfolio page.
+- `styles.css` — visual system and responsive layout.
+- `script.js` — client-side interactions.
+- `assets/` — visual assets used by the site.
+- `scripts/validate_site.py` — site validation helper.
+- `.github/workflows/site-check.yml` — automated site check.
+
+## Project links
+
+The portfolio links to the source repositories for AdaptShield, CyberRecon Agent, SecureLearn Agent, ZERO, Linux projects, machine-learning exercises and other work. Repository descriptions should be read alongside their own implementation status; planned work is not presented as a completed feature.
+
+## Contact
+
+- GitHub: [@manivelx](https://github.com/manivelx)
+- LinkedIn: [Manivel R](https://www.linkedin.com/in/mr-manivel-r/)
