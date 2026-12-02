@@ -1,11 +1,13 @@
 <p align="center">
-  <img src="./readme-banner.svg" alt="Manivel R · Portfolio — CYBERSECURITY · AI / ML · LINUX SYSTEMS" width="100%" />
+  <img src="./readme-banner.svg" alt="Manivel R · Portfolio — CYBERSECURITY · AI / ML · LINUX ENGINEERING" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-171717?style=for-the-badge&labelColor=E53935" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-171717?style=for-the-badge&labelColor=E53935" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-171717?style=for-the-badge&labelColor=E53935" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E53935?style=for-the-badge&labelColor=171717" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3_Motion-F59E0B?style=for-the-badge&labelColor=171717" alt="CSS3 Motion" />
+  <img src="https://img.shields.io/badge/Vanilla_JavaScript-F8FAFC?style=for-the-badge&labelColor=171717" alt="Vanilla JavaScript" />
+  <img src="https://img.shields.io/badge/Canvas_API-E53935?style=for-the-badge&labelColor=171717" alt="Canvas API" />
+  <img src="https://img.shields.io/badge/Intersection_Observer-F59E0B?style=for-the-badge&labelColor=171717" alt="Intersection Observer" />
 </p>
 
 <p align="center">
