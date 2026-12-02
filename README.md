@@ -1,16 +1,23 @@
+<h1 align="center">Manivel R — Portfolio</h1>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,100:351010&height=170&section=header&text=Manivel%20R%20%E2%80%94%20Portfolio&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=CYBERSECURITY%20%C2%B7%20AI%20%26%20ML%20%C2%B7%20LINUX&descAlignY=70&descSize=14" alt="Manivel R — Portfolio — CYBERSECURITY · AI & ML · LINUX" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=900&lines=HTML5%20%20%C2%B7%20%20CSS3%20%20%C2%B7%20%20JAVASCRIPT%20%20%C2%B7%20%20CYBERSECURITY" alt="html5, css3, javascript, cybersecurity" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BUILT%20BY-MANIVELX-E53935?style=for-the-badge&labelColor=171717" alt="Built by manivelx" />
-  <a href="https://github.com/manivelx"><img src="https://img.shields.io/badge/GITHUB-%40manivelx-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=171717" alt="GitHub profile" /></a>
-  <a href="https://manivelx.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-E53935?style=for-the-badge&labelColor=171717" alt="Portfolio" /></a>
+  <img src="https://img.shields.io/badge/HTML5-171717?style=for-the-badge&labelColor=E53935" alt="html5" />
+  <img src="https://img.shields.io/badge/CSS3-171717?style=for-the-badge&labelColor=E53935" alt="css3" />
+  <img src="https://img.shields.io/badge/JAVASCRIPT-171717?style=for-the-badge&labelColor=E53935" alt="javascript" />
+  <img src="https://img.shields.io/badge/CYBERSECURITY-171717?style=for-the-badge&labelColor=E53935" alt="cybersecurity" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/manivelx">GITHUB</a> · <a href="https://manivelx.github.io">PORTFOLIO</a>
 </p>
 
 ---
 
-Personal portfolio for Manivel R, a B.E. Computer Science (AI & ML) undergraduate at Anna University, Tiruchirappalli.
+ersonal portfolio for Manivel R, a B.E. Computer Science (AI & ML) undergraduate at Anna University, Tiruchirappalli.
 
 **Live site:** https://manivelx.github.io/
 
