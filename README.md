@@ -1,8 +1,8 @@
-<p align="center">
-  <img src="./logo.svg" width="96" height="96" alt="Manivel R portfolio monogram" />
-</p>
 <h1 align="center">Manivel R — Portfolio</h1>
 <p align="center"><strong>Selected work in software, AI and security.</strong></p>
+<p align="center">
+  <img src="./portfolio-banner.svg" width="100%" alt="Manivel X — engineering with a security mindset; software, AI and application security" />
+</p>
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&labelColor=20232a&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&labelColor=20232a&logo=css3&logoColor=white" alt="CSS3" />
