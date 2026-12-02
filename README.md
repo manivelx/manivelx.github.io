@@ -1,11 +1,13 @@
-<p><img src="./logo.svg" width="48" alt="Manivel R — Portfolio symbol" /></p>
-<h1>Manivel R — Portfolio</h1>
-<p><strong>A small, browser-native home for my work.</strong></p>
-<p>
-<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&labelColor=171717" alt="HTML" />
-<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&labelColor=171717" alt="CSS" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&labelColor=171717" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Canvas_API-E53935?style=flat-square&labelColor=171717" alt="Canvas API" />
+<p align="center">
+  <img src="./logo.svg" width="72" height="72" alt="Manivel R portfolio monogram" />
+</p>
+<h1 align="center">Manivel R — Portfolio</h1>
+<p align="center"><strong>Selected work in software, AI and security.</strong></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&labelColor=20232a&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&labelColor=20232a&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-D9B52B?style=flat-square&labelColor=20232a&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Canvas_API-6B7280?style=flat-square&labelColor=20232a" alt="Canvas API" />
 </p>
 
 The public portfolio for selected software projects, technical interests, learning progress and contact information. It uses HTML, CSS and vanilla JavaScript without a frontend framework or build step.
