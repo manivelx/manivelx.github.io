@@ -1,12 +1,14 @@
-<p align="center"><img src="./logo.svg" width="76" alt="MR portfolio monogram" /></p>
+<p><img src="./logo.svg" width="48" alt="Manivel R — Portfolio symbol" /></p>
+<h1>Manivel R — Portfolio</h1>
+<p><strong>A small, browser-native home for my work.</strong></p>
+<p>
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&labelColor=171717" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&labelColor=171717" alt="CSS" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&labelColor=171717" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Canvas_API-E53935?style=flat-square&labelColor=171717" alt="Canvas API" />
+</p>
 
-<h1 align="center">Manivel R — Digital Portfolio</h1>
-<p align="center"><strong>Cybersecurity · Artificial Intelligence · Linux Systems</strong></p>
-
-The public-facing portfolio for selected projects, technical interests, learning progress and contact information. Built with browser-native technologies and no frontend framework or build step.
-
-**Live site:** [manivelx.github.io](https://manivelx.github.io/)
-
+The public portfolio for selected software projects, technical interests, learning progress and contact information. It uses HTML, CSS and vanilla JavaScript without a frontend framework or build step.
 ## What you'll find
 
 - Selected software, AI/ML and security projects.
